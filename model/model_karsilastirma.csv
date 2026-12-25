@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Gradient Boosting,40.68,54.39,0.9835
+Rastgele Orman,41.65,55.9,0.9825
+Doğrusal Regresyon,72.46,88.87,0.9558
